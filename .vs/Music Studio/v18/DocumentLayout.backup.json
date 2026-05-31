@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|c:\\users\\user\\desktop\\projects\\music studio reservation system\\music reservation management system\\music_studio_reservation_management_system\\music studio\\createlogins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|solutionrelative:music studio\\createlogins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|c:\\users\\user\\desktop\\projects\\music studio reservation system\\music reservation management system\\music_studio_reservation_management_system\\music studio\\createlogins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|solutionrelative:music studio\\createlogins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|c:\\users\\user\\desktop\\projects\\music studio reservation system\\music reservation management system\\music_studio_reservation_management_system\\music studio\\studiodatabasedataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|solutionrelative:music studio\\studiodatabasedataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|c:\\users\\user\\desktop\\projects\\music studio reservation system\\music reservation management system\\music_studio_reservation_management_system\\music studio\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|solutionrelative:music studio\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|c:\\users\\user\\desktop\\projects\\music studio reservation system\\music reservation management system\\music_studio_reservation_management_system\\music studio\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|solutionrelative:music studio\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|c:\\users\\user\\desktop\\projects\\music studio reservation system\\music reservation management system\\music_studio_reservation_management_system\\music studio\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|solutionrelative:music studio\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|c:\\users\\user\\desktop\\projects\\music studio reservation system\\music reservation management system\\music_studio_reservation_management_system\\music studio\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{518DB0A0-3B01-498C-93A5-7A1C4A941335}|Music Studio\\Music Studio.csproj|solutionrelative:music studio\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudioDatabaseDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\StudioDatabaseDataSet.xsd",
+              "RelativeDocumentMoniker": "Music Studio\\StudioDatabaseDataSet.xsd",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\StudioDatabaseDataSet.xsd",
+              "RelativeToolTip": "Music Studio\\StudioDatabaseDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-05-31T02:09:34.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateLogins.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CreateLogins.cs",
+              "RelativeDocumentMoniker": "Music Studio\\CreateLogins.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CreateLogins.cs",
+              "RelativeToolTip": "Music Studio\\CreateLogins.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAswJ0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:15:17.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Music Studio\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\LoginForm.cs",
+              "RelativeToolTip": "Music Studio\\LoginForm.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAswLEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:14:42.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Music Studio\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\LoginForm.cs [Design]",
+              "RelativeToolTip": "Music Studio\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T00:14:36.386Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateLogins.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CreateLogins.cs",
+              "RelativeDocumentMoniker": "Music Studio\\CreateLogins.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CreateLogins.cs [Design]",
+              "RelativeToolTip": "Music Studio\\CreateLogins.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:40:02.867Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "Music Studio\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CustomerDashboard.cs [Design]",
+              "RelativeToolTip": "Music Studio\\CustomerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T06:36:08.693Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "Music Studio\\CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Music Studio Reservation System\\Music Reservation Management System\\Music_Studio_Reservation_Management_System\\Music Studio\\CustomerDashboard.cs",
+              "RelativeToolTip": "Music Studio\\CustomerDashboard.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAE8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T13:32:27.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
