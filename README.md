@@ -1,63 +1,230 @@
-# Standalone Reservation Management System
+# Music Studio Reservation Management System
 
-This project is a **Standalone Reservation Management System** developed using **C#** and **SQL**. It is designed to facilitate the staff of a music studio in managing various business operations such as handling customer reservations, purchases, inventory, and accounts. The system also implements **Role-Based Access Control**, ensuring that staff members have appropriate permissions based on their roles.
+A complete desktop-based Music Studio Reservation Management System developed using **C# Windows Forms (.NET Framework)** and **SQL Server**.
 
-This project focuses on providing staff with a robust, standalone solution for managing all internal processes related to the studio's daily operations. The system allows staff to manage customer data, oversee reservations and hires, track inventory, manage staff records, and handle financial accounting—all in an intuitive desktop application.
+This system allows administrators and customers to manage:
 
-## Features
-
-### Key Features:
-- **Reservation Management**: Manage studio reservations made by customers for sessions.
-- **Instrument Hire Management**: Handle and track instruments hired by customers.
-- **Inventory Management**: Add, update, and manage musical instruments available for hire.
-- **Staff Management**: Manage staff records, assign roles, and control access to different parts of the system.
-- **Account Management**: Manage financial operations, track invoices, and handle purchases.
-- **Role-Based Access Control**: Different roles (e.g., Admin, Receptionist, Inventory Manger, Accountant) have varying levels of access to system functionalities.
-
-## Technologies Used
-
-- **Frontend**: Windows Forms (C#)
-- **Backend**: C#/.NET Framework
-- **Database Management**: SQL Server Management Studio (SSMS)
-
-## Installation Guide
-
-### Step 1: Install SQL Server and Management Studio
-1. Download and install [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) and [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16).
-2. After installation, open SSMS and start your SQL Server instance.
-
-### Step 2: Set up the Database
-In **SSMS**, create a new database for the system. You can name it `MusicStudioDB`.
-
-### Step 3: Configure the Database Connection in the Application
-1. In the `<connectionStrings>` section, modify the connection string to match your SQL Server configuration:
-    ```xml
-    <connectionStrings>
-        <add name="MusicStudioDB"
-             connectionString="Data Source=YOUR_SERVER_NAME;Initial Catalog=MusicStudioDB;Integrated Security=True" 
-             providerName="System.Data.SqlClient" />
-    </connectionStrings>
-    ```
-   - Replace `YOUR_SERVER_NAME` with the name of your SQL Server instance.
-
-### Step 4: Build and Run the Application
-1. Open the `Music Studio.sln` solution file in **Visual Studio**.
-2. Build the project by selecting `Build > Build Solution`.
-3. Once the build succeeds, run the application by pressing `F5` or selecting `Debug > Start Debugging`.
-
-### Step 5: Logging In
-You can create a default user and change the credentials from the database via **SSMS**.
+* Studio reservations
+* Instrument hiring
+* Instrument returns
+* Customer management
+* Employee management
+* Login authentication
+* Password hashing security
+* Session reminders
+* Analytics and reports
 
 ---
 
-## Usage Guide
+# Technologies Used
 
-### Dashboard Overview
-Upon login, users are directed to the dashboard, where they can access different sections of the system based on their roles.
+* C#
+* Windows Forms (WinForms)
+* SQL Server
+* ADO.NET
+* SHA256 Password Hashing
+* Visual Studio
 
-### Key Functionalities:
-- **Manage Reservations**: Receptionists can create, update, or delete reservations and track booking history.
-- **Inventory Management**: Inventory Managers can add new instruments, edit existing records, and track stock levels.
-- **Manage Instrument Hiring**: Assign instruments to hire, track and generate invoices.
-- **Accounts and Billing**: Accountants can manage and track financial operations, including viewing and generating reports on reservations.
-- **Staff Management**: Admins can add, update, or remove staff records and assign roles with different permission levels.
+---
+
+# Features
+
+## Admin Features
+
+* Admin Login Authentication
+* Customer Management
+* Employee Management
+* Instrument Management
+* Reservation Management
+* Hire Management
+* Analytics Dashboard
+* Create Login Accounts
+* Delete Login Accounts
+* Logout System
+
+---
+
+## Customer Features
+
+* Customer Login Authentication
+* Reserve Studio Sessions
+* Hire Instruments
+* Return Instruments
+* Automatic Penalty Calculation
+* View Reservations
+* View Instrument Hires
+* Session Reminder Notifications
+* Logout System
+
+---
+
+# Security Features
+
+* SHA256 Password Hashing
+* Role-Based Authentication
+* Form Validation
+* SQL Parameterized Queries
+* Session Management
+
+---
+
+# Database Setup
+
+## Step 1 — Open SQL Server Management Studio
+
+Open:
+
+* SQL Server Management Studio (SSMS)
+
+Connect to your local SQL Server instance.
+
+---
+
+## Step 2 — Create Database
+
+Create a database named:
+
+```sql
+StudioDatabase
+```
+
+---
+
+## Step 3 — Import SQL File
+
+Inside the project folder:
+
+```text
+Databases/StudioDatabase.sql
+```
+
+Open the SQL file and execute it in SQL Server Management Studio.
+
+This will automatically create:
+
+* Tables
+* Relationships
+* Sample Data
+* Login Credentials
+
+---
+
+# Default Login Credentials
+
+## Admin Login
+
+```text
+Username: Emp001
+Password: Admin
+Role: Admin
+```
+
+---
+
+## Customer Login
+
+```text
+Username: Emp002
+Password: abc123
+Role: Customer
+```
+
+---
+
+# How to Run the Project
+
+## Step 1
+
+Open the solution file:
+
+```text
+Music_Studio_Reservation_Management_System.sln
+```
+
+using:
+
+* Visual Studio 2019 or later
+
+---
+
+## Step 2
+
+Restore NuGet packages if required.
+
+---
+
+## Step 3
+
+Ensure SQL Server is running.
+
+---
+
+## Step 4
+
+Update the connection string if needed.
+
+Connection string used:
+
+```csharp
+Data Source=localhost;
+Initial Catalog=StudioDatabase;
+Integrated Security=True;
+TrustServerCertificate=True;
+```
+
+---
+
+## Step 5
+
+Press:
+
+```text
+F5
+```
+
+to run the application.
+
+---
+
+# Project Structure
+
+```text
+Music_Studio/
+│
+├── Databases/
+│   └── StudioDatabase.sql
+│
+├── Forms/
+├── Properties/
+├── App.config
+├── Program.cs
+└── README.md
+```
+
+---
+
+# Password Hashing
+
+All passwords are stored using SHA256 hashing for improved security.
+
+---
+
+# Future Improvements
+
+* Online payment integration
+* Email notifications
+* Cloud database hosting
+* Multi-branch management
+* Mobile application support
+
+---
+
+# Author
+
+Savan Rajakaruna
+
+---
+
+# License
+
+This project is developed for educational and client-based purposes.
